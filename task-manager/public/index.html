@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="search-panel">
+      
+      <div>
+     
+        <input type="text" name="search-panel-text" id="search-panel-text" size="30" placeholder="Search tasks by name or description" />
+    </div>
+    <div>  
+    <button type="submit" name="search-panel-submit" id="search-panel-submit"> Search</button>
+  </div>
+  
+  
+      </div>
+    <div class="container">
+      <form>
+        <h1>Add New Task</h1>
+        <input type="text" id="taskName" placeholder="Task Name" />
+        <input type="text" id="description" placeholder="Task Description" />
+        <input type="text" id="assignedTo" placeholder="Assigned To" />
+        <select id="priority" required>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+        <input type="date" id="assignedDate" />
+        <input type="date" id="deadlineDate" />
+        <button type="submit" id="addTaskButton">Add Task</button>
+      </form>
+      <div class="taskList" id="taskList">
+        <h1>Task List</h1>
+      </div>
+      
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
+
